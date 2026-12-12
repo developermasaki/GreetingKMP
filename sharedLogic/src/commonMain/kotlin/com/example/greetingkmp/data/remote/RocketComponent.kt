@@ -1,5 +1,6 @@
 package com.example.greetingkmp.data.remote
 
+import co.touchlab.kermit.Logger
 import com.example.greetingkmp.data.model.LaunchListResponse
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
@@ -51,6 +52,7 @@ class RocketComponent: IRocketComponent {
             val lastLaunchDate = getDateOfLastSuccessfulLaunch()
             "The last successful rocket launch was on $lastLaunchDate."
         } catch (e: Exception) {
+            Logger.e("Failed to retrieve the last successful rocket launch date", e, TAG)
             "Failed to retrieve the last successful rocket launch date."
         }
     }
@@ -58,5 +60,7 @@ class RocketComponent: IRocketComponent {
     companion object {
         private const val LAUNCH_PREVIOUS_INFORMATION_URL =
             "https://lldev.thespacedevs.com/2.3.0/launches/previous/"
+
+        private const val TAG = "RocketComponent"
     }
 }
