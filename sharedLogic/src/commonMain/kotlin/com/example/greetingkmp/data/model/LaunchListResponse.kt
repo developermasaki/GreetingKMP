@@ -1,4 +1,4 @@
-package com.example.greetingkmp.data
+package com.example.greetingkmp.data.model
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
