@@ -50,7 +50,7 @@ class RocketComponent: IRocketComponent {
     override suspend fun launchPhrase(): String {
         return try {
             val lastLaunchDate = getDateOfLastSuccessfulLaunch()
-            "The last successful rocket launch was on $lastLaunchDate."
+            "The last successful rocket launch was on $lastLaunchDate 🚀"
         } catch (e: Exception) {
             Logger.e("Failed to retrieve the last successful rocket launch date", e, TAG)
             "Failed to retrieve the last successful rocket launch date."
