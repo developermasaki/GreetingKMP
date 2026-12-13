@@ -1,4 +1,4 @@
-package com.example.greetingkmp
+package com.example.greetingkmp.domain
 
 import com.example.greetingkmp.data.remote.RocketComponent
 import kotlinx.coroutines.delay

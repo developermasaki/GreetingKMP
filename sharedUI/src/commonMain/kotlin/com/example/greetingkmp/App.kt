@@ -14,6 +14,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.greetingkmp.domain.Greeting
 import org.jetbrains.compose.resources.painterResource
 
 import greetingkmp.sharedui.generated.resources.Res
