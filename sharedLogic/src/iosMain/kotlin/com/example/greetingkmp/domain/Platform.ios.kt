@@ -1,4 +1,4 @@
-package com.example.greetingkmp
+package com.example.greetingkmp.domain
 
 import platform.UIKit.UIDevice
 
